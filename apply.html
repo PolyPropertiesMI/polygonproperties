@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for a Rental – Polygon Properties</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            color: #333;
+        }
+        header {
+            background: #00264d;
+            color: #fff;
+            padding: 1rem;
+        }
+        header h1 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            margin-bottom: 1rem;
+            color: #00264d;
+        }
+        p.notice {
+            background: #e6f2ff;
+            padding: 1rem;
+            border-left: 4px solid #0077cc;
+            margin-bottom: 1.5rem;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin-top: 0.75rem;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            padding: 0.5rem;
+            margin-top: 0.25rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        textarea {
+            resize: vertical;
+        }
+        input[type="file"] {
+            border: none;
+        }
+        button {
+            margin-top: 1.5rem;
+            padding: 0.75rem;
+            background: #0077cc;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Polygon Properties – Rental Application</h1>
+    </header>
+    <div class="container">
+        <h2>Apply Now</h2>
+        <p class="notice"><strong>Important:</strong> To submit your application, please pay the non‑refundable application fee of <strong>$50</strong> via Cash&nbsp;App to <strong>$polygonpropertiesMI</strong> and upload a screenshot of your payment below. If your application is approved, the fee will be applied toward your security deposit.</p>
+        <form action="https://formsubmit.co/PolygonPropertiesMI@proton.me" method="POST" enctype="multipart/form-data">
+            <!-- FormSubmit configuration -->
+            <input type="hidden" name="_subject" value="New Rental Application">
+            <input type="hidden" name="_next" value="https://PolyPropertiesMI.github.io/polygonproperties/thankyou.html">
+            <label for="property">Property Desired</label>
+            <select id="property" name="Property" required>
+                <option value="Helen St NE">1012 Helen St NE</option>
+                <option value="Knapp St NE">4748 Knapp St NE</option>
+                <option value="Robey Pl SE">311 Robey Place SE</option>
+                <option value="Wealthy St SE">1600 Wealthy St SE</option>
+                <option value="Mardell Pl SW">224 Mardell Pl SW</option>
+            </select>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="Name" required>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="Email" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="Phone" required>
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="Date of Birth" required>
+            <label for="currentAddress">Current Address</label>
+            <textarea id="currentAddress" name="Current Address" rows="3" required></textarea>
+            <label for="landlord">Current Landlord Name &amp; Phone</label>
+            <textarea id="landlord" name="Current Landlord" rows="2" required></textarea>
+            <label for="employer">Employer Name &amp; Phone</label>
+            <textarea id="employer" name="Employer" rows="2" required></textarea>
+            <label for="income">Monthly Gross Income (USD)</label>
+            <input type="number" id="income" name="Monthly Income" step="0.01" required>
+            <label for="occupants">Number of Occupants</label>
+            <input type="number" id="occupants" name="Occupants" min="1" required>
+            <label for="pets">Do you have pets? If so, describe.</label>
+            <textarea id="pets" name="Pets" rows="2"></textarea>
+            <label for="paymentScreenshot">Screenshot of $50 payment (Cash&nbsp;App)</label>
+            <input type="file" id="paymentScreenshot" name="Attachment" accept="image/*" required>
+            <button type="submit">Submit Application</button>
+        </form>
+        <footer>
+            <p>If you have questions about the application process, please contact us at <a href="mailto:PolygonPropertiesMI@proton.me">PolygonPropertiesMI@proton.me</a>.</p>
+        </footer>
+    </div>
+</body>
+</html>

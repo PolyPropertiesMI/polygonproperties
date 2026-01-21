@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygon Properties – Rental Homes in Grand Rapids</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+        header {
+            background: #00264d;
+            color: #fff;
+            padding: 1rem;
+        }
+        header h1 {
+            font-size: 1.5rem;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        nav a {
+            color: #fff;
+            font-weight: bold;
+        }
+        .hero {
+            /* Hero background uses the Helen property photo at the repository root */
+            background-image: url('helen.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 4rem 2rem;
+            text-align: center;
+            color: #fff;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            background: #0077cc;
+            color: #fff;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .properties {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .property {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            background: #fff;
+        }
+        .property img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .property-details {
+            padding: 1rem;
+        }
+        .property-details h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .property-details p {
+            margin-bottom: 0.25rem;
+        }
+        .property-details .rent {
+            font-weight: bold;
+            margin-top: 0.5rem;
+        }
+        .rules {
+            margin-top: 3rem;
+        }
+        .rules h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .rules ul {
+            list-style: disc;
+            margin-left: 1.5rem;
+        }
+        footer {
+            background: #00264d;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Polygon Properties</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#listings">Available Rentals</a></li>
+                <li><a href="apply.html">Apply Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Comfortable Living in Grand Rapids</h2>
+        <p>Find your next rental home with us. Safe, reliable and affordable housing in a community you love.</p>
+        <a href="#listings" class="btn">View Listings</a>
+    </section>
+    <div class="container">
+        <section id="listings" class="properties">
+            <!-- Property listing: Helen -->
+            <div class="property">
+                <img src="helen.jpg" alt="1012 Helen St NE">
+                <div class="property-details">
+                    <h3>1012 Helen St NE</h3>
+                    <p>Northeast Grand Rapids (NE)</p>
+                    <p>4 bedrooms · 3 bathrooms</p>
+                    <p class="rent">$1,395/mo</p>
+                    <p><a href="apply.html">Apply now</a></p>
+                </div>
+            </div>
+            <!-- Property listing: Knapp -->
+            <div class="property">
+                <img src="knapp.jpg" alt="4748 Knapp St NE">
+                <div class="property-details">
+                    <h3>4748 Knapp St NE</h3>
+                    <p>Northeast Grand Rapids (NE)</p>
+                    <p>3 bedrooms · 1.5 bathrooms</p>
+                    <p class="rent">$1,350/mo</p>
+                    <p><a href="apply.html">Apply now</a></p>
+                </div>
+            </div>
+            <!-- Property listing: Robey -->
+            <div class="property">
+                <img src="robey.jpg" alt="311 Robey Pl SE">
+                <div class="property-details">
+                    <h3>311 Robey Place SE</h3>
+                    <p>Southeast Grand Rapids (SE)</p>
+                    <p>4 bedrooms · 2 bathrooms</p>
+                    <p class="rent">$1,375/mo</p>
+                    <p><a href="apply.html">Apply now</a></p>
+                </div>
+            </div>
+            <!-- Property listing: Wealthy -->
+            <div class="property">
+                <img src="wealthy.jpg" alt="1600 Wealthy St SE">
+                <div class="property-details">
+                    <h3>1600 Wealthy St SE</h3>
+                    <p>East Grand Rapids (SE)</p>
+                    <p>1 bedroom · 1 bathroom</p>
+                    <p class="rent">$1,325/mo</p>
+                    <p><a href="apply.html">Apply now</a></p>
+                </div>
+            </div>
+            <!-- Property listing: Mardell -->
+            <div class="property">
+                <img src="mardell.jpg" alt="224 Mardell Pl SW">
+                <div class="property-details">
+                    <h3>224 Mardell Pl SW</h3>
+                    <p>Southwest Grand Rapids (SW)</p>
+                    <p>3 bedrooms · 2 bathrooms</p>
+                    <p class="rent">$1,395/mo</p>
+                    <p><a href="apply.html">Apply now</a></p>
+                </div>
+            </div>
+        </section>
+        <section class="rules">
+            <h2>Rental Policies &amp; Application Information</h2>
+            <ul>
+                <li>Application fee of <strong>$50</strong> is payable via Cash&nbsp;App to <strong>$polygonpropertiesMI</strong>. If you are approved, this fee will be credited toward your security deposit.</li>
+                <li>Standard lease term is 12&nbsp;months.</li>
+                <li>Monthly household income must be at least three times the rent.</li>
+                <li>No smoking allowed on the premises.</li>
+                <li>Pets are considered on a case‑by‑case basis with an additional deposit.</li>
+                <li>Tenants are responsible for utilities unless otherwise specified.</li>
+                <li>Proof of renter’s insurance is required prior to move‑in.</li>
+            </ul>
+        </section>
+    </div>
+    <footer id="contact">
+        <p><strong>Contact Us</strong></p>
+        <p>Email: <a href="mailto:PolygonPropertiesMI@proton.me">PolygonPropertiesMI@proton.me</a></p>
+        <p>Phone: (616) 626‑8802</p>
+        <p>Office: 1407 4th St&nbsp;NW, Grand Rapids, MI&nbsp;49504</p>
+        <p>© <script>document.write(new Date().getFullYear());</script> Polygon Properties. All rights reserved.</p>
+    </footer>
+</body>
+</html>
